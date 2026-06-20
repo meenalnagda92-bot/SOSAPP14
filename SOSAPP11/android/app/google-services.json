@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "861435889236",
+    "project_id": "emergency-sos-app-fa76a",
+    "storage_bucket": "emergency-sos-app-fa76a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861435889236:android:812a58f0901270cc9e4fc1",
+        "android_client_info": {
+          "package_name": "com.mlsu.expence"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861435889236-m5s2554ntbqtem91vjqe1fteeqdmlpk0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mlsu.expence",
+            "certificate_hash": "b9b134334e3288b3efecb0eb96ad415341f41019"
+          }
+        },
+        {
+          "client_id": "861435889236-ps65odl5v4jfotla10gbrgvfrc1rva23.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCp_NH5sAukRIehJspUi5nRwV8kylbX5Hw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861435889236-ps65odl5v4jfotla10gbrgvfrc1rva23.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
